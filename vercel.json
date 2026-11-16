@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/profile",
+      "destination": "/profile.html"
+    }
+  ]
+}
