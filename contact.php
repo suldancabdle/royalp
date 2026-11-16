@@ -96,7 +96,7 @@ $body = "Name: {$name}\n"
     . "\nMessage:\n{$message}\n";
 
 // Use a sender on our own domain and set Reply-To to the enquirer.
-$from = 'no-reply@royalelevators.so';
+$from = 'no-reply@royalelevator.so';
 $headers = "From: Royal Elevators Website <{$from}>\r\n"
     . "Reply-To: {$name} <{$email}>\r\n"
     . "Content-Type: text/plain; charset=UTF-8\r\n";

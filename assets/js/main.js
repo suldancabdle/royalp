@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var SITE_URL = 'https://www.royalelevators.so/';
+  var SITE_URL = 'https://royalelevator.so/';
   var PHONE_DISPLAY = '+252 615 595 976';
   var WHATSAPP_URL = 'https://wa.me/252615595976';
   var LANG_KEY = 'royalLang';
@@ -25,6 +25,7 @@
       'nav.why': 'Why Us',
       'nav.social': 'Follow Us',
       'nav.contact': 'Contact',
+      'nav.profile': 'Company Profile',
       'nav.cta': 'Get in Touch',
       'intro.skip': 'Skip Intro',
       'hero.kicker': 'Mogadishu · Somalia',
@@ -125,6 +126,55 @@
       'footer.address': 'Taleex, Towxiid Tower, Floor 2, Mogadishu',
       'footer.rights': 'All rights reserved.',
       'footer.credit': 'Copyright © Fariid Tech',
+      'profile.meta.title': 'Company Profile | Royal Elevator & Escalator Ltd — Mogadishu, Somalia',
+      'profile.meta.description': 'The official company profile of Royal Elevator & Escalator Ltd — reliable elevator and escalator solutions for residential, commercial, hospitality, healthcare and institutional developments across Somalia.',
+      'profile.eyebrow': 'Company Profile',
+      'profile.coverNote': 'Official Company Profile',
+      'profile.metaLocation': 'Mogadishu, Somalia',
+      'profile.metaSolutions': 'Elevator & Escalator Solutions',
+      'profile.metaLanguages': 'English / Somali',
+      'profile.print': 'Print / Save as PDF',
+      'profile.back': 'Back to Website',
+      'profile.contents': 'Contents',
+      'profile.contentsAria': 'Company profile contents',
+      'profile.s1': 'Who We Are',
+      'profile.s1kicker': 'Introduction',
+      'profile.s2': 'What We Do',
+      'profile.s2kicker': 'Our Services',
+      'profile.s3': 'Sectors We Serve',
+      'profile.s3kicker': 'Industries',
+      'profile.s4': 'How We Work',
+      'profile.s4kicker': 'Our Process',
+      'profile.s5': 'Why Royal',
+      'profile.s5kicker': 'Our Difference',
+      'profile.s6': 'Contact',
+      'profile.s6kicker': 'Get in Touch',
+      'profile.quote': 'We are committed to moving people safely, comfortably, and efficiently.',
+      'profile.sectors.lead': 'Our solutions support the way people move through many types of buildings.',
+      'profile.process.lead': 'A clear structure from the first planning conversation to long-term care.',
+      'profile.social': 'Follow Royal',
+      'profile.qr.title': 'Share this profile',
+      'profile.qr.note': 'Scan to open the official company profile.',
+      'profile.sec1.title': 'Residential',
+      'profile.sec1.desc': 'Home and low-rise lifts that bring comfort, convenience and accessibility to villas and apartment buildings.',
+      'profile.sec2.title': 'Commercial',
+      'profile.sec2.desc': 'High-performance vertical transportation for offices, retail and mixed-use developments with demanding daily traffic.',
+      'profile.sec3.title': 'Hospitality',
+      'profile.sec3.desc': 'Smooth, quiet and reliable solutions that support a premium guest experience in hotels and hospitality venues.',
+      'profile.sec4.title': 'Healthcare',
+      'profile.sec4.desc': 'Dependable, accessible transportation designed to support the movement of patients, staff and visitors.',
+      'profile.sec5.title': 'Institutional',
+      'profile.sec5.desc': 'Solutions for public, educational and institutional buildings where safety and continuity matter.',
+      'profile.proc1.title': 'Selection & Planning',
+      'profile.proc1.desc': 'Equipment selection and technical planning shaped around your building, usage and budget.',
+      'profile.proc2.title': 'Supply',
+      'profile.proc2.desc': 'Supply of carefully selected equipment from international manufacturing partners.',
+      'profile.proc3.title': 'Installation',
+      'profile.proc3.desc': 'Professional installation by experienced technicians, coordinated around your schedule.',
+      'profile.proc4.title': 'Testing & Commissioning',
+      'profile.proc4.desc': 'Thorough testing and commissioning before a safe, confident handover.',
+      'profile.proc5.title': 'Ongoing Maintenance',
+      'profile.proc5.desc': 'Scheduled care and responsive support that protect long-term performance.',
       'toast.copied': 'Phone number copied',
       'toast.copyFailed': 'Unable to copy — please select the number manually.',
       'toast.shareCopied': 'Profile link copied'
@@ -145,6 +195,7 @@
       'nav.why': 'Sababta Nala Dooran',
       'nav.social': 'Nala Soco',
       'nav.contact': 'Xiriir',
+      'nav.profile': 'Profile-ka Shirkadda',
       'nav.cta': 'Nala Soo Xiriir',
       'intro.skip': 'Ka Bood Hordhaca',
       'hero.kicker': 'Muqdisho · Soomaaliya',
@@ -245,6 +296,55 @@
       'footer.address': 'Taleex, Towxiid Tower, Dabaqa 2aad, Muqdisho',
       'footer.rights': 'Xuquuqda oo dhan way dhowran tahay.',
       'footer.credit': 'Xuquuqda daabacaadda © Fariid Tech',
+      'profile.meta.title': 'Profile-ka Shirkadda | Royal Elevator & Escalator Ltd — Muqdisho, Soomaaliya',
+      'profile.meta.description': 'Profile-ka rasmiga ah ee Royal Elevator & Escalator Ltd — xalal wiishash iyo escalator oo lagu kalsoonaan karo oo loogu talagalay dhismayaasha guryaha, ganacsiga, hoteellada, caafimaadka iyo hay\'adaha Soomaaliya.',
+      'profile.eyebrow': 'Profile-ka Shirkadda',
+      'profile.coverNote': 'Profile Rasmi ah oo Shirkadda',
+      'profile.metaLocation': 'Muqdisho, Soomaaliya',
+      'profile.metaSolutions': 'Xalal Wiishash iyo Escalator',
+      'profile.metaLanguages': 'Ingiriisi / Soomaali',
+      'profile.print': 'Daabac / Kaydi PDF',
+      'profile.back': 'Ku Noqo Bogga',
+      'profile.contents': 'Tusmada',
+      'profile.contentsAria': 'Tusmada profile-ka shirkadda',
+      'profile.s1': 'Ku Saabsan Shirkadda',
+      'profile.s1kicker': 'Hordhac',
+      'profile.s2': 'Waxa Aan Qabanno',
+      'profile.s2kicker': 'Adeegyadeenna',
+      'profile.s3': 'Qaybaha Aan U Adeegno',
+      'profile.s3kicker': 'Qaybaha',
+      'profile.s4': 'Sida Aan U Shaqeyno',
+      'profile.s4kicker': 'Habka Shaqada',
+      'profile.s5': 'Sababta Royal',
+      'profile.s5kicker': 'Farqiga Annaga',
+      'profile.s6': 'Xiriir',
+      'profile.s6kicker': 'Nala Soo Xiriir',
+      'profile.quote': 'Waxaa naga go\'an inaan dadka u fududeyno inay si ammaan ah, raaxo leh oo hufan ugu kala gudbaan dabaqyada.',
+      'profile.sectors.lead': 'Xalalkeennu waxay taageeraan sida dadku ugu dhex socdaan noocyo kala duwan oo dhismayaal ah.',
+      'profile.process.lead': 'Hab cad oo laga bilaabo wada-hadalka qorsheynta ilaa dayactirka muddada dheer.',
+      'profile.social': 'La Soco Royal',
+      'profile.qr.title': 'La Wadaag Profile-kan',
+      'profile.qr.note': 'Isticmaal si aad u furto profile-ka rasmiga ah ee shirkadda.',
+      'profile.sec1.title': 'Guryaha',
+      'profile.sec1.desc': 'Wiishash guryaha iyo dhismayaasha hooseeya oo raaxo, fududayn iyo marin u helid u keena guryaha iyo dhismayaasha dabaqyada.',
+      'profile.sec2.title': 'Ganacsiga',
+      'profile.sec2.desc': 'Gaadiid dabaqeed waxqabad sare leh oo loogu talagalay xafiisyada, dukaamada iyo dhismayaasha isku dhafan ee isticmaalka maalinlaha ah.',
+      'profile.sec3.title': 'Hoteellada',
+      'profile.sec3.desc': 'Xalal hufan, aamusan oo lagu kalsoonaan karo oo taageera khibrad marti oo heer sare ah hoteellada iyo goobaha martigelinta.',
+      'profile.sec4.title': 'Xarumaha Caafimaadka',
+      'profile.sec4.desc': 'Gaadiid lagu kalsoonaan karo oo marin u helid leh oo loogu talagalay dhaqdhaqaaqa bukaannada, shaqaalaha iyo booqdayaasha.',
+      'profile.sec5.title': "Hay'adaha",
+      'profile.sec5.desc': "Xalal loogu talagalay dhismayaasha dowladda, waxbarashada iyo hay'adaha halkaas oo badbaadada iyo sii socoshada ay muhiim yihiin.",
+      'profile.proc1.title': 'Xulasho iyo Qorsheyn',
+      'profile.proc1.desc': 'Xulashada qalabka iyo qorsheynta farsamo oo ku saleysan dhismahaaga, isticmaalkaaga iyo miisaaniyaddaada.',
+      'profile.proc2.title': 'Keenis',
+      'profile.proc2.desc': 'Keenista qalab si taxadar leh loo doortay oo ka yimid shirkado caalami ah oo wax soo saara.',
+      'profile.proc3.title': 'Rakibid',
+      'profile.proc3.desc': 'Rakibid xirfadeed oo ay sameeyaan farsamoyaqaanno khibrad leh, isla markaana la jaanqaadaya jadwalkaaga.',
+      'profile.proc4.title': 'Tijaabin iyo Hawlgelin',
+      'profile.proc4.desc': 'Tijaabin buuxda iyo hawlgelin ka hor wareejin ammaan ah oo kalsooni leh.',
+      'profile.proc5.title': 'Dayactir Joogto ah',
+      'profile.proc5.desc': 'Dayactir qorsheysan iyo taageero degdeg ah oo ilaalinaya waxqabadka muddada dheer.',
       'toast.copied': 'Lambarka telefoonka waa la koobiyay',
       'toast.copyFailed': 'Lama koobiyi karin — fadlan gacanta ku dooro lambarka.',
       'toast.shareCopied': 'Xiriirka bogga waa la koobiyay'
@@ -263,10 +363,18 @@
     if (node && value) node.setAttribute('content', value);
   }
 
+  function getCanonicalUrl() {
+    var link = document.querySelector('link[rel="canonical"]');
+    return link && link.href ? link.href : SITE_URL;
+  }
+
   function applyLanguage(lang) {
     if (!I18N[lang]) lang = 'en';
     currentLang = lang;
     var dict = I18N[lang];
+    var isProfile = document.documentElement.getAttribute('data-page') === 'profile';
+    var title = isProfile ? dict['profile.meta.title'] : dict['meta.title'];
+    var description = isProfile ? dict['profile.meta.description'] : dict['meta.description'];
 
     document.documentElement.lang = lang;
 
@@ -285,13 +393,13 @@
       if (dict[key] != null) node.setAttribute('aria-label', dict[key]);
     });
 
-    if (dict['meta.title']) document.title = dict['meta.title'];
-    setMeta('meta[name="description"]', dict['meta.description']);
-    setMeta('meta[property="og:title"]', dict['meta.title']);
-    setMeta('meta[property="og:description"]', dict['meta.description']);
+    if (title) document.title = title;
+    setMeta('meta[name="description"]', description);
+    setMeta('meta[property="og:title"]', title);
+    setMeta('meta[property="og:description"]', description);
     setMeta('meta[property="og:locale"]', lang === 'so' ? 'so_SO' : 'en_US');
-    setMeta('meta[name="twitter:title"]', dict['meta.title']);
-    setMeta('meta[name="twitter:description"]', dict['meta.description']);
+    setMeta('meta[name="twitter:title"]', title);
+    setMeta('meta[name="twitter:description"]', description);
 
     document.querySelectorAll('.lang-btn').forEach(function (btn) {
       var active = btn.getAttribute('data-lang') === lang;
@@ -462,6 +570,30 @@
     sections.forEach(function (section) { spy.observe(section); });
   }
 
+  function initProfileIndex() {
+    var links = document.querySelectorAll('.profile-index-nav a[href^="#"]');
+    var sections = document.querySelectorAll('[data-profile-section]');
+    if (!links.length || !sections.length || !('IntersectionObserver' in window)) return;
+
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var id = '#' + entry.target.id;
+        links.forEach(function (link) {
+          link.classList.toggle('is-active', link.getAttribute('href') === id);
+        });
+      });
+    }, { rootMargin: '-24% 0px -64% 0px' });
+
+    sections.forEach(function (section) { observer.observe(section); });
+  }
+
+  function initPrint() {
+    document.querySelectorAll('[data-print]').forEach(function (button) {
+      button.addEventListener('click', function () { window.print(); });
+    });
+  }
+
   /* ---------------- Reveal on scroll ---------------- */
   function initReveal() {
     var nodes = document.querySelectorAll('.reveal');
@@ -493,9 +625,18 @@
     var pngBtn = document.getElementById('qr-download-png');
     var svgBtn = document.getElementById('qr-download-svg');
     var urlLabel = document.getElementById('qr-url');
+    var qrUrl = wrap.getAttribute('data-qr-url') || getCanonicalUrl();
+    var fileBase = document.documentElement.getAttribute('data-page') === 'profile'
+      ? 'royal-elevator-company-profile-qr'
+      : 'royal-elevator-qr';
 
     if (urlLabel) {
-      try { urlLabel.textContent = new URL(SITE_URL).host; } catch (e) {}
+      try {
+        var parsed = new URL(qrUrl);
+        urlLabel.textContent = parsed.pathname && parsed.pathname !== '/'
+          ? parsed.host + parsed.pathname
+          : parsed.host;
+      } catch (e) {}
     }
 
     if (typeof qrcode !== 'function') {
@@ -505,7 +646,7 @@
     }
 
     var qr = qrcode(0, 'H');
-    qr.addData(SITE_URL, 'Byte');
+    qr.addData(qrUrl, 'Byte');
     qr.make();
 
     var count = qr.getModuleCount();
@@ -547,12 +688,12 @@
         var canvas = paint(24);
         if (canvas.toBlob) {
           canvas.toBlob(function (blob) {
-            if (blob) saveBlob(blob, 'royal-elevator-qr.png');
+            if (blob) saveBlob(blob, fileBase + '.png');
           }, 'image/png');
         } else {
           var link = document.createElement('a');
           link.href = canvas.toDataURL('image/png');
-          link.download = 'royal-elevator-qr.png';
+          link.download = fileBase + '.png';
           document.body.appendChild(link);
           link.click();
           link.remove();
@@ -563,7 +704,7 @@
     if (svgBtn) {
       svgBtn.addEventListener('click', function () {
         var svg = qr.createSvgTag({ cellSize: 20, margin: 80 });
-        saveBlob(new Blob([svg], { type: 'image/svg+xml;charset=utf-8' }), 'royal-elevator-qr.svg');
+        saveBlob(new Blob([svg], { type: 'image/svg+xml;charset=utf-8' }), fileBase + '.svg');
       });
     }
   }
@@ -607,15 +748,16 @@
     var shareBtn = document.getElementById('share-profile');
     if (shareBtn) {
       shareBtn.addEventListener('click', function () {
+        var shareUrl = getCanonicalUrl();
         var shareData = {
-          title: 'Royal Elevator & Escalator Ltd',
+          title: document.title,
           text: t('hero.tagline'),
-          url: SITE_URL
+          url: shareUrl
         };
         if (navigator.share) {
           navigator.share(shareData).catch(function () {});
         } else {
-          copyText(SITE_URL).then(function () {
+          copyText(shareUrl).then(function () {
             showToast(t('toast.shareCopied'));
           }).catch(function () {
             showToast(t('toast.copyFailed'));
@@ -741,6 +883,8 @@
   initHeader();
   initReveal();
   initScrollSpy();
+  initProfileIndex();
+  initPrint();
   initQr();
   initContactActions();
   initContactForm();
