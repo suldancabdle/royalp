@@ -617,98 +617,6 @@
     nodes.forEach(function (node) { observer.observe(node); });
   }
 
-  /* ---------------- QR code ---------------- */
-  function initQr() {
-    var wrap = document.getElementById('qr-canvas');
-    if (!wrap) return;
-
-    var pngBtn = document.getElementById('qr-download-png');
-    var svgBtn = document.getElementById('qr-download-svg');
-    var urlLabel = document.getElementById('qr-url');
-    var qrUrl = wrap.getAttribute('data-qr-url') || getCanonicalUrl();
-    var fileBase = document.documentElement.getAttribute('data-page') === 'profile'
-      ? 'royal-elevator-company-profile-qr'
-      : 'royal-elevator-qr';
-
-    if (urlLabel) {
-      try {
-        var parsed = new URL(qrUrl);
-        urlLabel.textContent = parsed.pathname && parsed.pathname !== '/'
-          ? parsed.host + parsed.pathname
-          : parsed.host;
-      } catch (e) {}
-    }
-
-    if (typeof qrcode !== 'function') {
-      if (pngBtn) pngBtn.disabled = true;
-      if (svgBtn) svgBtn.disabled = true;
-      return;
-    }
-
-    var qr = qrcode(0, 'H');
-    qr.addData(qrUrl, 'Byte');
-    qr.make();
-
-    var count = qr.getModuleCount();
-
-    function paint(scale) {
-      var margin = 4 * scale;
-      var size = count * scale + margin * 2;
-      var canvas = document.createElement('canvas');
-      canvas.width = size;
-      canvas.height = size;
-      var ctx = canvas.getContext('2d');
-      ctx.fillStyle = '#FFFFFF';
-      ctx.fillRect(0, 0, size, size);
-      ctx.save();
-      ctx.translate(margin, margin);
-      qr.renderTo2dContext(ctx, scale);
-      ctx.restore();
-      return canvas;
-    }
-
-    var display = paint(14);
-    display.style.maxWidth = '232px';
-    wrap.innerHTML = '';
-    wrap.appendChild(display);
-
-    function saveBlob(blob, filename) {
-      var url = URL.createObjectURL(blob);
-      var link = document.createElement('a');
-      link.href = url;
-      link.download = filename;
-      document.body.appendChild(link);
-      link.click();
-      link.remove();
-      window.setTimeout(function () { URL.revokeObjectURL(url); }, 1200);
-    }
-
-    if (pngBtn) {
-      pngBtn.addEventListener('click', function () {
-        var canvas = paint(24);
-        if (canvas.toBlob) {
-          canvas.toBlob(function (blob) {
-            if (blob) saveBlob(blob, fileBase + '.png');
-          }, 'image/png');
-        } else {
-          var link = document.createElement('a');
-          link.href = canvas.toDataURL('image/png');
-          link.download = fileBase + '.png';
-          document.body.appendChild(link);
-          link.click();
-          link.remove();
-        }
-      });
-    }
-
-    if (svgBtn) {
-      svgBtn.addEventListener('click', function () {
-        var svg = qr.createSvgTag({ cellSize: 20, margin: 80 });
-        saveBlob(new Blob([svg], { type: 'image/svg+xml;charset=utf-8' }), fileBase + '.svg');
-      });
-    }
-  }
-
   /* ---------------- Contact actions ---------------- */
   function copyText(value) {
     if (navigator.clipboard && window.isSecureContext) {
@@ -885,7 +793,6 @@
   initScrollSpy();
   initProfileIndex();
   initPrint();
-  initQr();
   initContactActions();
   initContactForm();
   initFooter();
