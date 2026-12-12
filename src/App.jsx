@@ -6,6 +6,7 @@ import Header from './components/Header';
 import Hero from './components/Hero';
 import About from './components/About';
 import Services from './components/Services';
+import SmartSolutions from './components/SmartSolutions';
 import WhyUs from './components/WhyUs';
 import Social from './components/Social';
 import Contact from './components/Contact';
@@ -100,6 +101,7 @@ export default function App() {
         <Hero ready={ready} />
         <About />
         <Services />
+        <SmartSolutions />
         <WhyUs />
         <Social />
         <Contact />

@@ -5,6 +5,7 @@ const NAV = [
   { href: '#home', key: 'nav.home' },
   { href: '#about', key: 'nav.about' },
   { href: '#services', key: 'nav.services' },
+  { href: '#solutions', key: 'nav.solutions' },
   { href: '/profile.html', key: 'nav.profile', external: true },
   { href: '#why', key: 'nav.why' },
   { href: '#contact', key: 'nav.contact' }

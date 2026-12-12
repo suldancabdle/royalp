@@ -11,6 +11,7 @@ import {
 } from './Icons';
 
 const PHONE_DISPLAY = '+252 615 595 976';
+const MAIL_TO = 'info@royalelevator.so';
 const MAP_URL =
   'https://www.google.com/maps/search/?api=1&query=Taleex%2C%20Towxiid%20Tower%2C%20Mogadishu%2C%20Somalia';
 
@@ -42,7 +43,6 @@ export default function Contact() {
   const { t } = useLanguage();
   const formRef = useRef(null);
   const [status, setStatus] = useState({ type: '', msg: '' });
-  const [sending, setSending] = useState(false);
   const [toast, setToast] = useState('');
   const toastTimer = useRef(null);
 
@@ -95,31 +95,15 @@ export default function Contact() {
       return;
     }
 
-    setSending(true);
-    setStatus({ type: '', msg: '' });
+    const subject = encodeURIComponent(`Website enquiry — ${name}`);
+    const body = encodeURIComponent(
+      `Name: ${name}\nEmail: ${email}\nPhone: ${phone || '—'}\n\nMessage:\n${message}`
+    );
 
-    const payload = new FormData();
-    payload.append('name', name);
-    payload.append('email', email);
-    payload.append('phone', phone);
-    payload.append('message', message);
+    window.location.href = `mailto:${MAIL_TO}?subject=${subject}&body=${body}`;
 
-    fetch('contact.php', {
-      method: 'POST',
-      body: payload,
-      headers: { Accept: 'application/json' }
-    })
-      .then((res) => res.json().catch(() => Promise.reject(new Error('bad-response'))))
-      .then((res) => {
-        if (res && res.ok) {
-          setStatus({ type: 'ok', msg: t('form.success') });
-          form.reset();
-        } else {
-          throw new Error('send-failed');
-        }
-      })
-      .catch(() => setStatus({ type: 'err', msg: t('form.error') }))
-      .finally(() => setSending(false));
+    setStatus({ type: 'ok', msg: t('form.mailtoSent') });
+    form.reset();
   };
 
   return (
@@ -272,8 +256,8 @@ export default function Contact() {
                 {status.msg}
               </p>
 
-              <button type="submit" className="btn btn-gold btn-block" disabled={sending}>
-                {sending ? t('form.sending') : t('form.send')}
+              <button type="submit" className="btn btn-gold btn-block">
+                {t('form.send')}
               </button>
               <p className="form-note">{t('form.note')}</p>
             </form>

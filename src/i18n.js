@@ -1,7 +1,7 @@
 export const en = {
   'meta.title': 'Royal Elevator & Escalator Ltd — Elevating Your Expectations | Mogadishu, Somalia',
   'meta.description':
-    'Royal Elevator & Escalator Ltd delivers reliable, innovative and high-quality elevator and escalator solutions across Somalia — supply, installation, maintenance, modernization, testing and after-sales support.',
+    'Royal Elevator & Escalator Ltd delivers reliable, innovative and high-quality elevator and escalator solutions across Somalia — supply, installation, maintenance, modernization, testing and after-sales support. We also provide technical & smart building solutions: gypsum interiors, CCTV & security, access control, electrical and smart home automation.',
   'a11y.skip': 'Skip to content',
   'intro.aria': 'Royal Elevator introduction',
   'intro.skip': 'Skip Intro',
@@ -74,6 +74,63 @@ export const en = {
   'svc6.desc':
     'Ongoing support and service after installation, for long-term performance and peace of mind.',
   'svc6.short': 'After-Sales',
+  'nav.solutions': 'Smart Solutions',
+  'solutions.kicker': 'Technical & Smart Solutions',
+  'solutions.title': 'Beyond vertical transportation',
+  'solutions.lead':
+    'Royal Elevator & Escalator Ltd also delivers integrated technical and smart building solutions — from interiors and security to electrical and automation — for homes, offices and commercial projects across Somalia.',
+  'solutions.note':
+    'Elevator & escalator services remain our core specialty — these additional solutions let us support more of your building under one trusted team.',
+  'solutions.badge': 'New',
+  'solutions.included': 'Included services',
+  'solutions.quote': 'Request a Quote',
+  'solutions.whatsapp': 'WhatsApp',
+  'solutions.waPrefix': 'Hello Royal Elevator, I would like to request a quote for: ',
+  'solutions.ctaTitle': 'Have a technical or smart-building project?',
+  'solutions.ctaText':
+    'Talk to our team for a tailored quote on any of the solutions above — supply, installation and maintenance included.',
+  'sol1.title': 'Gypsum & Interior Decoration',
+  'sol1.desc':
+    'Elegant gypsum ceilings, decorative walls and complete interior finishing that elevate any space.',
+  'sol1.li1': 'Gypsum ceiling installation',
+  'sol1.li2': 'Decorative wall designs',
+  'sol1.li3': 'Interior finishing works',
+  'sol1.li4': 'Modern lighting design',
+  'sol2.title': 'CCTV & Security Systems',
+  'sol2.desc':
+    'Reliable surveillance and security systems that protect your property around the clock.',
+  'sol2.li1': 'CCTV supply and installation',
+  'sol2.li2': 'IP camera systems',
+  'sol2.li3': 'DVR / NVR configuration',
+  'sol2.li4': 'Remote surveillance and monitoring',
+  'sol3.title': 'Smart Locks & Access Control',
+  'sol3.desc':
+    'Modern, keyless entry and access control for safer, smarter buildings.',
+  'sol3.li1': 'Fingerprint and digital door locks',
+  'sol3.li2': 'RFID access systems',
+  'sol3.li3': 'Biometric access control',
+  'sol3.li4': 'Smart entry solutions',
+  'sol4.title': 'Electrical Installation & Maintenance',
+  'sol4.desc':
+    'Safe, code-compliant wiring and power systems, installed and maintained by professionals.',
+  'sol4.li1': 'Residential and commercial wiring',
+  'sol4.li2': 'Lighting and power systems',
+  'sol4.li3': 'Distribution board installation',
+  'sol4.li4': 'Electrical maintenance and troubleshooting',
+  'sol5.title': 'Smart Home Automation',
+  'sol5.desc':
+    'Connected living with intelligent lighting, switches and automated everyday comfort.',
+  'sol5.li1': 'Smart lighting systems',
+  'sol5.li2': 'Smart switches and sockets',
+  'sol5.li3': 'Automated curtains',
+  'sol5.li4': 'Integrated home automation',
+  'sol6.title': 'Technical & Building Solutions',
+  'sol6.desc':
+    'End-to-end technical support, equipment supply and on-site project coordination.',
+  'sol6.li1': 'Technical consultation',
+  'sol6.li2': 'Equipment supply',
+  'sol6.li3': 'Site inspection and project coordination',
+  'sol6.li4': 'Installation and maintenance services',
   'why.kicker': 'Why Choose Royal',
   'why.title': 'Engineered for safety. Built to last.',
   'why.lead':
@@ -119,6 +176,8 @@ export const en = {
   'form.sending': 'Sending…',
   'form.note': 'Your details are used only to reply to your enquiry.',
   'form.success': 'Thank you — your message has been sent. We will be in touch shortly.',
+  'form.mailtoSent':
+    'Your message is ready in your email app — just press Send to deliver it to us. If nothing opened, email info@royalelevator.so directly.',
   'form.error':
     'Sorry, something went wrong. Please try again or contact us directly by phone or WhatsApp.',
   'form.required': 'Please complete the required fields.',
@@ -126,6 +185,7 @@ export const en = {
   'footer.about': 'Reliable, innovative and high-quality elevator and escalator solutions for Somalia.',
   'footer.explore': 'Explore',
   'footer.services': 'Services',
+  'footer.tech': 'Technical & Smart Solutions',
   'footer.contact': 'Contact',
   'footer.address': 'Taleex, Towxiid Tower, Floor 2, Mogadishu',
   'footer.rights': 'All rights reserved.',
@@ -138,7 +198,7 @@ export const en = {
 export const so = {
   'meta.title': 'Royal Elevator & Escalator Ltd — Kor u Qaadista Rajadaada | Muqdisho, Soomaaliya',
   'meta.description':
-    'Royal Elevator & Escalator Ltd waxay Soomaaliya ka bixisaa xalal wiishash iyo escalator oo lagu kalsoonaan karo, casri ah oo tayo leh — keenista, rakibidda, dayactirka, casriyeynta, tijaabinta iyo taageerada macaamiisha.',
+    'Royal Elevator & Escalator Ltd waxay Soomaaliya ka bixisaa xalal wiishash iyo escalator oo lagu kalsoonaan karo, casri ah oo tayo leh — keenista, rakibidda, dayactirka, casriyeynta, tijaabinta iyo taageerada macaamiisha. Waxay sidoo kale bixisaa xalal farsamo & casri: qurxinta gypsum, CCTV & amniga, xakamaynta gelitaanka, korontada iyo otomaatigga guriga.',
   'a11y.skip': 'U bood nuxurka',
   'intro.aria': 'Hordhaca Royal Elevator',
   'intro.skip': 'Ka Bood Hordhaca',
@@ -211,6 +271,63 @@ export const so = {
   'svc6.desc':
     'Taageero iyo adeeg joogto ah rakibidda kadib, si loo hubiyo waxqabad waqti dheer iyo kalsooni.',
   'svc6.short': 'Adeeg Kadib',
+  'nav.solutions': 'Xalal Casri',
+  'solutions.kicker': 'Xalal Farsamo & Casri ah',
+  'solutions.title': 'Ka baxsan gaadiidka dabaqeed',
+  'solutions.lead':
+    'Royal Elevator & Escalator Ltd waxay sidoo kale bixisaa xalal farsamo iyo dhisme oo isku dhafan — laga bilaabo qurxinta gudaha iyo amniga ilaa korontada iyo otomaatigga — loogu talagalay guryaha, xafiisyada iyo mashaariicda ganacsiga ee Soomaaliya.',
+  'solutions.note':
+    'Adeegyada wiishashka iyo escalator-ka ayaa ah takhasuskayaga ugu weyn — xallalkan dheeraadka ah waxay noo ogolaadaan inaan dhismahaaga ku taageerno koox keliya oo lagu kalsoonaan karto.',
+  'solutions.badge': 'Cusub',
+  'solutions.included': 'Adeegyada lagu daray',
+  'solutions.quote': 'Codso Qiimo-sheeg',
+  'solutions.whatsapp': 'WhatsApp',
+  'solutions.waPrefix': 'Salaam Royal Elevator, waxaan jeclaan lahaa qiimo-sheeg ku saabsan: ',
+  'solutions.ctaTitle': 'Ma haysaa mashruuc farsamo ama dhisme casri ah?',
+  'solutions.ctaText':
+    'La hadal kooxdeenna si aad u hesho qiimo-sheeg ku habboon xalal kasta oo kor ku xusan — keenis, rakibid iyo dayactir oo ay ku jiraan.',
+  'sol1.title': 'Gypsum & Qurxinta Gudaha',
+  'sol1.desc':
+    'Saqafka gypsum oo quruxsan, naqshado derbi oo qurxin ah iyo dhammaystir gudaha oo buuxa oo kor u qaada meel kasta.',
+  'sol1.li1': 'Rakibidda saqafka gypsum',
+  'sol1.li2': 'Naqshadaha derbiyada qurxinta',
+  'sol1.li3': 'Hawlaha dhammaystirka gudaha',
+  'sol1.li4': 'Naqshadaynta iftiinka casriga ah',
+  'sol2.title': 'CCTV & Nidaamyada Amniga',
+  'sol2.desc':
+    'Nidaamyo ilaalin iyo ammaan lagu kalsoonaan karo oo ilaaliya hantidaada maalin iyo habeen.',
+  'sol2.li1': 'Keenista iyo rakibidda CCTV',
+  'sol2.li2': 'Nidaamyada kamarad IP',
+  'sol2.li3': 'Habaynta DVR / NVR',
+  'sol2.li4': 'Ilaalin iyo kormeer fog',
+  'sol3.title': 'Qufiyada Casriga & Xakamaynta Gelitaanka',
+  'sol3.desc':
+    'Gelitaan casri ah oo aan fure lahayn iyo xakamayn gelitaan oo dhismayaal ammaan iyo caqli leh.',
+  'sol3.li1': 'Qufiyada faraha iyo qufiyada dhijitaalka ah',
+  'sol3.li2': 'Nidaamyada gelitaanka RFID',
+  'sol3.li3': 'Xakamaynta gelitaanka biometric',
+  'sol3.li4': 'Xalal gelitaan casri ah',
+  'sol4.title': 'Rakibidda & Dayactirka Korontada',
+  'sol4.desc':
+    'Xiriir koronto oo ammaan ah oo waafaqsan heerarka, oo ay rakibeen oo dayactireen xirfadlayaal.',
+  'sol4.li1': 'Xiriirka korontada guryaha iyo ganacsiga',
+  'sol4.li2': 'Nidaamyada iftiinka iyo tamarta',
+  'sol4.li3': 'Rakibidda boodhka qaybinta',
+  'sol4.li4': 'Dayactirka iyo xallinta ciladaha korontada',
+  'sol5.title': 'Otomaatigga Guriga Casriga',
+  'sol5.desc':
+    'Nolol isku xiran oo leh iftiin caqli leh, furayaal iyo raaxo maalinle ah oo otomaatig ah.',
+  'sol5.li1': 'Nidaamyada iftiinka caqli leh',
+  'sol5.li2': 'Furayaal iyo soketada caqli leh',
+  'sol5.li3': 'Daahyada otomaatig ah',
+  'sol5.li4': 'Otomaatig guri oo isku dhafan',
+  'sol6.title': 'Xalal Farsamo & Dhisme',
+  'sol6.desc':
+    'Taageero farsamo oo dhamaystiran, keenista qalabka iyo isku-dubbarid mashruuc oo goobta.',
+  'sol6.li1': 'La-talin farsamo',
+  'sol6.li2': 'Keenista qalabka',
+  'sol6.li3': 'Baaritaanka goobta iyo isku-dubbaridka mashruuca',
+  'sol6.li4': 'Adeegyada rakibidda iyo dayactirka',
   'why.kicker': 'Sababta Royal',
   'why.title': 'Loogu talagalay badbaadada. Looguna dhisay waqti dheer.',
   'why.lead':
@@ -258,6 +375,8 @@ export const so = {
   'form.sending': 'Dirayo…',
   'form.note': "Macluumaadkaaga waxaa loo isticmaalaa kaliya in lagaga jawaabo su'aashaada.",
   'form.success': 'Mahadsanid — fariintaada waa la diray. Dhawaan waan kula soo xiriiri doonaa.',
+  'form.mailtoSent':
+    'Fariintaada waxay diyaar u tahay barnaamijkaaga iimaylka — kaliya riix Dir si aad noogu soo dirto. Haddii waxba aan furmin, si toos ah iimayl ugu soo dir info@royalelevator.so.',
   'form.error':
     'Waan ka xunnahay, wax baa qaldan. Fadlan isku day mar kale ama si toos ah nala soo xiriir telefoon ama WhatsApp.',
   'form.required': 'Fadlan buuxi goobaha loo baahan yahay.',
@@ -266,6 +385,7 @@ export const so = {
     'Xalal wiishash iyo escalator oo lagu kalsoonaan karo, casri ah oo tayo leh oo loogu talagalay Soomaaliya.',
   'footer.explore': 'Baar',
   'footer.services': 'Adeegyada',
+  'footer.tech': 'Xalal Farsamo & Casri',
   'footer.contact': 'Xiriir',
   'footer.address': 'Taleex, Towxiid Tower, Dabaqa 2aad, Muqdisho',
   'footer.rights': 'Xuquuqda oo dhan way dhowran tahay.',

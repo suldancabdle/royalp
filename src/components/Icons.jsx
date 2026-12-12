@@ -63,6 +63,74 @@ export function IconSupport() {
   );
 }
 
+export function IconGypsum() {
+  return (
+    <svg {...base}>
+      <path d="M3 6h18M3 12h18M3 18h18" />
+      <path d="M7 3v18M17 3v18" />
+    </svg>
+  );
+}
+
+export function IconCamera() {
+  return (
+    <svg {...base}>
+      <rect x="3" y="6" width="13" height="8" rx="2" />
+      <path d="M16 9l5-2v7l-5-2" />
+      <circle cx="8" cy="10" r="1.5" />
+    </svg>
+  );
+}
+
+export function IconLock() {
+  return (
+    <svg {...base}>
+      <rect x="5" y="10" width="14" height="10" rx="2" />
+      <path d="M8 10V7a4 4 0 018 0v3" />
+      <circle cx="12" cy="15" r="1.4" />
+      <path d="M12 16.4V17.5" />
+    </svg>
+  );
+}
+
+export function IconBolt() {
+  return (
+    <svg {...base}>
+      <path d="M13 3L5 13h6l-1 8 8-10h-6l1-8z" />
+    </svg>
+  );
+}
+
+export function IconSmartHome() {
+  return (
+    <svg {...base}>
+      <path d="M3 11l9-7 9 7" />
+      <path d="M5 10v10h14V10" />
+      <path d="M9.5 16.5a3.5 3.5 0 015 0" />
+      <path d="M11.5 14.4a1.2 1.2 0 011 0" />
+      <circle cx="12" cy="18.2" r=".5" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+
+export function IconTools() {
+  return (
+    <svg {...base}>
+      <circle cx="9" cy="9" r="2.2" />
+      <path d="M9 3.8v1.6M9 12.6v1.6M3.8 9h1.6M12.6 9h1.6M5.3 5.3l1.1 1.1M11.6 11.6l1.1 1.1M12.7 5.3l-1.1 1.1M6.4 11.6l-1.1 1.1" />
+      <path d="M15 21l4.5-4.5-2-2L13 19v2z" />
+    </svg>
+  );
+}
+
+export function IconArrow() {
+  return (
+    <svg {...base}>
+      <path d="M5 12h14M13 6l6 6-6 6" />
+    </svg>
+  );
+}
+
 export function IconShield() {
   return (
     <svg {...base}>

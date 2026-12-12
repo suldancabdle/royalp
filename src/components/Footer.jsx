@@ -60,6 +60,7 @@ export default function Footer() {
           <a href="#home">{t('nav.home')}</a>
           <a href="#about">{t('nav.about')}</a>
           <a href="#services">{t('nav.services')}</a>
+          <a href="#solutions">{t('nav.solutions')}</a>
           <a href="/profile.html">{t('nav.profile')}</a>
           <a href="#why">{t('nav.why')}</a>
           <a href="#contact">{t('nav.contact')}</a>
@@ -72,6 +73,7 @@ export default function Footer() {
           <a href="#services">{t('svc3.short')}</a>
           <a href="#services">{t('svc4.short')}</a>
           <a href="#services">{t('svc6.short')}</a>
+          <a href="#solutions">{t('footer.tech')}</a>
         </div>
 
         <div className="footer-col">
